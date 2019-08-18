@@ -1,1 +1,1 @@
-failure policies
+Failure policies are used to handle message processing failures.  All failure policies must implement the interface [IFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/Abstractions/IFailurePolicy.cs).
