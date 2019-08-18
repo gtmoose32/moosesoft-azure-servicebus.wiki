@@ -5,5 +5,5 @@ Failure policies are used to handle message processing failures.  A failure poli
 
 All failure policies must implement the interface [IFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/Abstractions/IFailurePolicy.cs).  Currently there are three different failure policy implementations included, [AbandonMessageFailurePolicy ](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/AbandonMessageFailurePolicy.cs), [CloneMessageFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/CloneMessageFailurePolicy.cs) and [DeferMessageFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/DeferMessageFailurePolicy.cs).  
 
-## AbandonMessageFailurePolicy
+### AbandonMessageFailurePolicy
 
