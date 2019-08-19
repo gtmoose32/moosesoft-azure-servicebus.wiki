@@ -7,7 +7,7 @@ All failure policies must implement the interface [IFailurePolicy](https://githu
 
 ### AbandonMessageFailurePolicy
 
-AbandonMessageFailurePolicy won't handle any exception that occurs during message processing.  Therefore, the [MessageContextProcessor](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/MessageContextProcessor) will just abandon the message using the [IMessageReceiver](https://github.com/Azure/azure-service-bus-dotnet/blob/dev/src/Microsoft.Azure.ServiceBus/Core/IMessageReceiver.cs) attached to the [MessageContext](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/MessageContext.cs) currently being processed.
+AbandonMessageFailurePolicy won't handle any exception that occurs during message processing.  Therefore, the [MessageContextProcessor](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/MessageContextProcessor) will immediately abandon the message using the [IMessageReceiver](https://github.com/Azure/azure-service-bus-dotnet/blob/dev/src/Microsoft.Azure.ServiceBus/Core/IMessageReceiver.cs) attached to the [MessageContext](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/MessageContext.cs) currently being processed.
 
 ### CloneMessageFailurePolicy
 
