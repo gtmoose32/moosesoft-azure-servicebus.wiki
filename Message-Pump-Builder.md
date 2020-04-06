@@ -6,7 +6,7 @@ Example usage:
 receiver.ConfigureMessagePump()
     .WithMessageProcessor<SampleMessageProcessor>()
     .WithDeferFailurePolicy(e => e is InvalidOperationException)
-    .WithBackOffDelayStrategy(ExponentialBackOffDelayStrategy.Default)
+    .WithExponentialBackOffDelayStrategy()
     .BuildMessagePump(ExceptionReceivedHandler);
 ```
 
