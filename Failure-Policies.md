@@ -7,13 +7,15 @@ All failure policies must implement the interface [IFailurePolicy](https://githu
 
 ### [AbandonMessageFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/AbandonMessageFailurePolicy.cs)
 
-This policy by default abandon message behavior to all exceptions that occurs during message processing.  Therefore, the [MessageContextProcessor](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/MessageContextProcessor) will immediately abandon the message using the [IMessageReceiver](https://github.com/Azure/azure-service-bus-dotnet/blob/dev/src/Microsoft.Azure.ServiceBus/Core/IMessageReceiver.cs) attached to the [MessageContext](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/MessageContext.cs) currently being processed.
+This failure policy will abandon all messages for any exception that occurs during message processing.  Therefore, the [MessageContextProcessor](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/MessageContextProcessor) will immediately abandon the message using the [IMessageReceiver](https://github.com/Azure/azure-service-bus-dotnet/blob/dev/src/Microsoft.Azure.ServiceBus/Core/IMessageReceiver.cs) attached to the [MessageContext](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/MessageContext.cs) currently being processed.
 
 ### [CloneMessageFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/CloneMessageFailurePolicy.cs)
 
-This failure policy is designed to clone the current message, then reschedule the newly cloned message for a time determined by a [IBackOffDelayStrategy](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/Back-Off-Delay-Strategies)calculation.  
+This failure policy is designed to clone the current message and resend them back to the Service Bus entity from which they were retrieved at a scheduled later time.  This behavior is invoked when an exception matches can handle exception logic passed into the ctor.  
 
 ### DeferMessageFailurePolicy
+
+This failure policy is designed to leverage the [Azure Service Bus Defer Message](https://docs.microsoft.com/en-us/azure/service-bus-messaging/message-deferral) capability.  A message pointer will be created by this policy which will serve as a mechanism to locate the deferred message to be received at a later time.  This behavior is invoked when an exception matches can handle exception logic passed into the ctor.  
 
 ### Custom Failure Policy
 
