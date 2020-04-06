@@ -2,7 +2,7 @@ The library now has a builder pattern to support fluent syntax for wiring up an 
 
 ```csharp
 receiver.ConfigureMessagePump()
-    .WithMessageProcessor(new SampleMessageProcessor())
+    .WithMessageProcessor<SampleMessageProcessor>()
     .WithDeferFailurePolicy(e => e is InvalidOperationException)
     .WithBackOffDelayStrategy(ExponentialBackOffDelayStrategy.Default)
     .BuildMessagePump(ExceptionReceivedHandler);
