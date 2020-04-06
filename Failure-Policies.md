@@ -11,6 +11,8 @@ AbandonMessageFailurePolicy won't handle any exception that occurs during messag
 
 ### CloneMessageFailurePolicy
 
+This failure policy is designed to clone the current message, then reschedule the newly cloned message for a time determined by a IBackOffDelayStrategy calculation.  
+
 ### DeferMessageFailurePolicy
 
 ### Custom Failure Policy
