@@ -1,4 +1,6 @@
-The library now has a builder pattern to support fluent syntax for wiring up an Azure Service Bus message handler to your [IMessageReceiver](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.core.imessagereceiver?view=azure-dotnet).  Please see example below:
+The library now has a builder pattern to support fluent syntax for wiring up an Azure Service Bus message handler to your [IMessageReceiver](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.core.imessagereceiver?view=azure-dotnet).  
+
+Example usage:
 
 ```csharp
 receiver.ConfigureMessagePump()
@@ -7,4 +9,6 @@ receiver.ConfigureMessagePump()
     .WithBackOffDelayStrategy(ExponentialBackOffDelayStrategy.Default)
     .BuildMessagePump(ExceptionReceivedHandler);
 ```
+
+There is also a .Net Core console sample located [here](https://github.com/gtmoose32/moosesoft-azure-servicebus/tree/master/samples/MessagePumpConsoleSample) that can be run locally.
 
