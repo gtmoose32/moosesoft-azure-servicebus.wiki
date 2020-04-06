@@ -5,7 +5,7 @@ Example usage:
 ```csharp
 receiver.ConfigureMessagePump()
     .WithMessageProcessor<SampleMessageProcessor>()
-    .WithDeferFailurePolicy(e => e is InvalidOperationException)
+    .WithCloneFailurePolicy(e => e is InvalidOperationException)
     .WithExponentialBackOffDelayStrategy()
     .BuildMessagePump(ExceptionReceivedHandler);
 ```
