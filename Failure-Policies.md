@@ -13,7 +13,7 @@ This failure policy will abandon all messages for any exception that occurs duri
 
 This failure policy is designed to clone the current message and resend them back to the Service Bus entity from which they were retrieved at a scheduled later time.  This behavior is invoked when an exception matches can handle exception logic passed into the ctor.  
 
-### DeferMessageFailurePolicy
+### [DeferMessageFailurePolicy](https://github.com/gtmoose32/moosesoft-azure-servicebus/blob/master/src/MooseSoft.Azure.ServiceBus/FailurePolicy/DeferMessageFailurePolicy.cs)
 
 This failure policy is designed to leverage the [Azure Service Bus Defer Message](https://docs.microsoft.com/en-us/azure/service-bus-messaging/message-deferral) capability.  A message pointer will be created by this policy which will serve as a mechanism to locate the deferred message to be received at a later time.  This behavior is invoked when an exception matches can handle exception logic passed into the ctor.  
 
