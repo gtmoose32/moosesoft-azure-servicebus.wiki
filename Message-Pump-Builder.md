@@ -3,6 +3,7 @@ The library now has a builder pattern to support fluent syntax for wiring up an 
 Example usage:
 
 ```csharp
+IMessageReceiver receiver = new MessageReceiver(connection, entityPath);
 receiver.ConfigureMessagePump()
     .WithMessageProcessor<SampleMessageProcessor>()
     .WithCloneFailurePolicy(e => e is InvalidOperationException)
