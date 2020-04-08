@@ -1,4 +1,4 @@
-The library now has a builder pattern to support fluent syntax for wiring up an Azure Service Bus message handler to your [IMessageReceiver](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.core.imessagereceiver?view=azure-dotnet).  
+Beginning with v2.1, a builder pattern has been added to support fluent syntax for wiring up an Azure Service Bus message handler to your [IMessageReceiver](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.servicebus.core.imessagereceiver?view=azure-dotnet).  
 
 Example usage:
 
