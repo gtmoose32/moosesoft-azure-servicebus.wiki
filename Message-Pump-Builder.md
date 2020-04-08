@@ -4,6 +4,7 @@ Example usage:
 
 ```csharp
 IMessageReceiver receiver = new MessageReceiver(connection, entityPath);
+
 receiver.ConfigureMessagePump()
     .WithMessageProcessor<SampleMessageProcessor>()
     .WithCloneFailurePolicy(e => e is InvalidOperationException)
