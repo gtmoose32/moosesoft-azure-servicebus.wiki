@@ -3,11 +3,5 @@ A cross-platform library supporting netstandard2.0, Moosesoft.Azure.ServiceBus e
 Install via NuGet first: 
 
 ```
-Install-Package Moosesoft.Azure.Servicebus
-```
-
-or via the .NET Core command line interface:
-
-```
 dotnet add package Moosesoft.Azure.Servicebus
 ```
