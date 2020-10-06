@@ -1,4 +1,4 @@
 1. [Failure Policies](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/Failure-Policies)
 2. [Back Off Delay Strategies](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/Back-Off-Delay-Strategies)
-3. [Message Processing](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/MessageContextProcessor)
+3. [Message Processing](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/Message-Processing)
 4. [Builders](https://github.com/gtmoose32/moosesoft-azure-servicebus/wiki/Builders)
