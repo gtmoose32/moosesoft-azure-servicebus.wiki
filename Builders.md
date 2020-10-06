@@ -2,8 +2,6 @@ Executable sample code can be found [here](https://github.com/gtmoose32/moosesof
 
 ## Message Pump
 
-Example usage:
-
 ```csharp
 var connection = new ServiceBusConnection(connectionString);
 var receiver = new MessageReceiver(connection, entityPath);
